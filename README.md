@@ -19,7 +19,7 @@ costs, and fills capped by each option's traded volume.
 <!-- live:start -->
 | Live since | Days valued | Account (paper, Rs) | Return since go-live | Last result | Latest fingerprint |
 |---|---|---|---|---|---|
-| 05 Nov 2026 | 16 | 10,076,502 | +0.77% | +0.09% (2026-11-30 book, valued 2026-12-01) | `3807edb61353...` decided 2026-12-01 at 15:14:30 IST |
+| 05 Nov 2026 | 17 | 10,075,896 | +0.76% | -0.01% (2026-12-01 book, valued 2026-12-02) | `5d4b311e79f7...` decided 2026-12-02 at 15:14:42 IST |
 
 *Updated automatically by each day's run. Failed days: 0. Every row: [records/daily.csv](records/daily.csv).*
 <!-- live:end -->
