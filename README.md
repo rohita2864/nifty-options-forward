@@ -19,10 +19,12 @@ costs, and fills capped by each option's traded volume.
 <!-- live:start -->
 | Live since | Days valued | Account (paper, Rs) | Return since go-live | Last result | Latest fingerprint |
 |---|---|---|---|---|---|
-| 05 Nov 2026 | 30 | 10,143,801 | +1.44% | +0.09% (2026-12-18 book, valued 2026-12-21) | 2026-12-23: run_failed |
+| 05 Nov 2026 | 32 | 10,147,612 | +1.48% | +0.06% (2026-12-22 book, valued 2026-12-23) | `de125f07b74a...` decided 2026-12-23 at filled 2026-12-24 06:41:38 IST |
 
-*Updated automatically by each day's run. Failed days: 3. Every row: [records/daily.csv](records/daily.csv).*
+*Updated automatically by each day's run. Failed days: 0. Every row: [records/daily.csv](records/daily.csv).*
 <!-- live:end -->
+
+> **21-23 Dec 2026 were filled in later, on 24 Dec.** On those days NSE listed more strikes for the 29 Dec expiry than the system's 160 input slots, and every attempt stopped at an input check. After the fix (the strikes furthest from the price, which the system cannot trade, are left out), each day was decided from its own 15:13 snapshot saved that afternoon, with data up to that day only, and valued at the next day's snapshot. Their fingerprints were published on 24 Dec, not before those days' close.
 
 ![performance](records/performance.png)
 
